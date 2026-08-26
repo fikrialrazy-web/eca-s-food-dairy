@@ -1,0 +1,6 @@
+{
+  "name": "Eca's Food & Cafe Diary",
+  "description": "Aplikasi Food Diary & Cafe Tracker romantis dan estetik dengan Peta Petualangan Kuliner interaktif untuk mencatat kenangan bersama Eca.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
